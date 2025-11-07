@@ -79,8 +79,7 @@ SQL-Project---Zomato
 ---
 
 ### 🧑‍💻 Author
+**Gulbaaz**  
+DTU’22 | Data & Business Analyst | SQL, Power BI, Excel Projects on GitHub  
+📫 [GitHub Profile](https://github.com/Gulbaaz)
 
-Gulbaaz
-📍 Delhi, India
-💼 Data Analyst | SQL | Python | Power BI
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/gulbaaz/)
