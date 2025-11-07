@@ -1,4 +1,4 @@
-# 🍽️ SQL Project — Zomato Customer & Sales Data Analysis  
+# 🍽️ SQL Project - Zomato Customer & Sales Data Analysis  
 
 ### 🧠 Project Overview  
 This project focuses on analyzing **Zomato’s customer purchase and membership data** using SQL.  
