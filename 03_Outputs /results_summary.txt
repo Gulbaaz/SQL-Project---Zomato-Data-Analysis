@@ -1,0 +1,9 @@
+Results Summary — Zomato Customer & Sales Data Analysis
+
+1. The dataset provides a clear overview of customer activity, membership behavior, and product trends on Zomato.  
+2. SQL queries helped analyze purchase frequency, total spending, and loyalty member performance across different time frames.  
+3. Most customers made repeated purchases, showing good engagement with the platform.  
+4. Product p2 appeared as the most frequently purchased item, suggesting higher popularity and customer preference.  
+5. Gold members showed a difference in purchase timing and quantity compared to non-members, reflecting loyalty impact.  
+6. Ranking and point-based calculations added another dimension to understand user value and transaction history.  
+7. Overall, this project demonstrates practical SQL usage for customer behavior and business performance analysis.
